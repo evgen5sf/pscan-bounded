@@ -1,0 +1,16 @@
+{
+  "name": "pscan-bounded",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bounded TCP port scanner for a single host",
+  "author": "Cole Harper",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
